@@ -64,11 +64,9 @@ Enter Quantity: 2
 Item Added Successfully!
 ```
 
-## Authors
+## Author
 
 - M. Rudra Sai Pratap Reddy
-- N. Aravind
-- M. Debojit
 
 **Course Facilitator:** Mr. Anudeep Meda, Assistant Professor
 **Department:** Computer Science and Engineering (AI & ML), Vardhaman College of Engineering
