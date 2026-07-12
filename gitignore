@@ -1,0 +1,15 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+cart_system
+
+# IDE / editor files
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS files
+.DS_Store
+Thumbs.db
